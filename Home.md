@@ -48,9 +48,9 @@ Programátor sa dá jednoducho vyrobiť z prevodníka USB-to-Serial.
 
 ## Mechanická konštrukcia
 
-<img width="443" height="289" alt="image" src="https://github.com/mateuskoOAMDG/Time-switch-for-Pavol/blob/main/images/case-thumb.png" />
+<img alt="image" src="https://github.com/mateuskoOAMDG/Time-switch-for-Pavol/blob/main/images/case-thumb.png" />
 
-Krabička na časovač je vyrobená z dvoch dielov (top.stl, bottom.stl), ktoré sa spoja štyrmi skrutkami 3x25 so zapustenou hlavou a maticami M3. 
+Krabička na časovač je vyrobená z dvoch dielov (top.stl, bottom.stl), ktoré sa spoja štyrmi skrutkami 3x25 so zapustenou hlavou a maticami M3.
 Displej je podopretý dielom (support.stl) ktorý sa prilepí sa DPS v mieste displeja. 
 Na tlačidlá sú nasadené okrúhle hmatníky s priemerom 12 mm na dištančných dieloch (dist.stl).
 
