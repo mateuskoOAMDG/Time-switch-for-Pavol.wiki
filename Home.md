@@ -28,6 +28,11 @@ OLED displej je pripojený k mikrokontroléru cez I2C.
 
 ## Doska s plošnými spojmi
 DPS je obojstranná s rozmermi 96 x 60 mm Masky na výrobu DPS aj výrobné Gerber súbory sú v repozitári.
+<img width="242" height="400" alt="image" src="https://github.com/user-attachments/assets/4764a9ee-a9b5-4075-90bb-0c452bd27899" />
+
+<img width="223" height="367" alt="image" src="https://github.com/user-attachments/assets/3d035372-a591-4f96-a08f-4499c7f3906d" />
+
+<img width="276" height="462" alt="image" src="https://github.com/user-attachments/assets/587c5da9-a039-41fb-9122-96bd7e56d749" />
 
 ## Softvér
 Program pre mikrokontrolér je vytvorený v prostredí Arduino, do ktorého bola doinštalovaná podpora pre tento typ mikrokontroléra. Rozširujúca doska sa volá MegaTinyCore od Spence Konde (http://drazzy.com/package_drazzy.com_index.json)
@@ -39,5 +44,12 @@ Program je napísaný s ohľadom na bezpečné vypnutie časovača. Pri ladení 
 Program do mikrokontroléra sa nahráva cez rozhranie UPDI vyvedené na konektor X1. Teda je potrebný programátor, ktorý sa na jednej strane zapojí do USB portu počítača a na druhej strane do konektora X1. 
 Programátor sa dá jednoducho vyrobiť z prevodníka USB-to-Serial.
 
+## Mechanická konštrukcia
+
+<img width="424" height="292" alt="image" src="https://github.com/user-attachments/assets/badf9e86-7ac2-4f21-86ff-db91bdf12108" />
+
+Krabička na časovač je vyrobená z dvoch dielov (top.stl, bottom.stl), ktoré sa spoja štyrmi skrutkami 3x25 so zapustenou hlavou a maticami M3. 
+Displej je podopretý dielom (support.stl) ktorý sa prilepí sa DPS v mieste displeja. 
+Na tlačidlá sú nasadené okrúhle hmatníky s priemerom 12 mm na dištančných dieloch (dist.stl).
 
 
