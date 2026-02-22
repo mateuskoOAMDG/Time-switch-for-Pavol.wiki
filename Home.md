@@ -13,7 +13,7 @@ Elektronika je navrhnutá tak, aby vo vypnutom stave zariadenie neodoberalo žia
 * Mode   - dlhé podržanie - uloženie času do predvoľby, krátke stlačenie - zmena intervalu zvyšovania a znižovania času.
 
 ## Elektronika
-Časovač riadi mikrokontrolér ATtiny3224. Napätie 5V na jeho napájanie dodáva lineárny stabilizátor zo vstupného napätia 12 V. Spínanie napájania pripojeného spotrebiča zabezpečuje relé K1. Požiadavka na napájanie časovača bola, aby vo vypnutom stave neodoberal z batérie žiaden prúd. Týmto sa napájacia časť stala trochu zložitejšou. 
+Časovač riadi mikrokontrolér IC1 ATtiny3224. Napätie 5V na jeho napájanie dodáva lineárny stabilizátor IC2 typu L78L05 zo vstupného napätia 12 V. Spínanie napájania pripojeného spotrebiča zabezpečuje relé K1. Požiadavka na napájanie časovača bola, aby vo vypnutom stave neodoberal z batérie žiaden prúd. Týmto sa napájacia časť stala trochu zložitejšou. 
 
 Napájanie zapína kontakt relé K1. Cievka relé K1 je pripojená na kolektor tranzistora Q2 a je zopnutá, ak bázou tranzistora tečie prúd. To sa stane buď pri stlačení tlačidla S1, alebo keď mikrokontrolér "pridrží" napájanie napäťovou úrovňou HIGH (5V) na pine PA4. Dióda D4 chráni mikrokontrolér, na ktorého pin PA4 by sa inak dostalo napätie 12V zo stlačeného tlačidla S1. 
 Signál stlačenia tlačidla S1 je tiež privedený na pin mikrokontroléra PA5 cez rezistor R1 a tranzistor Q1. Pri stlačení tlačidla sa tranzistor otvorí a na pine PA5 bude logická hodnota LOW (0 V). Pin PA5 má zapnutý interný pull-up rezistor. Dióda D3 oddeľuje obvod tlačidla S1 od signálu HIGH (5 V) z pinu PA4.
@@ -29,7 +29,9 @@ OLED displej je pripojený k mikrokontroléru cez I2C.
 ## Doska s plošnými spojmi
 DPS je obojstranná s rozmermi ... x  .... Masky na výrobu DPS aj výrobné Gerber súbory sú v repozitári.
 
-
+## Softvér
+Program pre mikrokontrolér je vytvorený v prostredí Arduino, do ktorého bola doinštalovaná podpora pre tento typ mikrokontroléra. Rozširujúca doska sa volá MegaTinyCore od Spence Konde.
+Zobrazovanie na displeji je ovládané knižnicou U2G8, ktorú treba tiež doinštalovať v Library Manager-ovi
 
 
 
