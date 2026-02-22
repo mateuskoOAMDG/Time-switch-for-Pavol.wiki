@@ -31,9 +31,7 @@ OLED displej je pripojený k mikrokontroléru cez I2C.
 DPS je obojstranná s rozmermi 96 x 60 mm Masky na výrobu DPS aj výrobné Gerber súbory sú v repozitári.
 
 <img alt="image" src="https://github.com/mateuskoOAMDG/Time-switch-for-Pavol/blob/main/images/pcb-top-thumb.png" />
-
 <img alt="image" src="https://github.com/mateuskoOAMDG/Time-switch-for-Pavol/blob/main/images/pcb-bottom-thumb.png" />
-
 <img alt="image" src="https://github.com/mateuskoOAMDG/Time-switch-for-Pavol/blob/main/images/pcb-assembly-thumb.png" />
 
 ## Softvér
