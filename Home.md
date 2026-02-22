@@ -1,4 +1,5 @@
 # Timer - Časový spínač do automobilu
+**pracovná verzia** 
 ## Popis
 Časový spínač je určený na spínanie napájania pre ohrievaciu podložku na sedadlo auta.
 Napája sa napätím 12 V a pomocou elektromagnetického relé spína záťaž 12V / 8A.
