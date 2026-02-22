@@ -30,8 +30,14 @@ OLED displej je pripojený k mikrokontroléru cez I2C.
 DPS je obojstranná s rozmermi ... x  .... Masky na výrobu DPS aj výrobné Gerber súbory sú v repozitári.
 
 ## Softvér
-Program pre mikrokontrolér je vytvorený v prostredí Arduino, do ktorého bola doinštalovaná podpora pre tento typ mikrokontroléra. Rozširujúca doska sa volá MegaTinyCore od Spence Konde.
-Zobrazovanie na displeji je ovládané knižnicou U2G8, ktorú treba tiež doinštalovať v Library Manager-ovi
+Program pre mikrokontrolér je vytvorený v prostredí Arduino, do ktorého bola doinštalovaná podpora pre tento typ mikrokontroléra. Rozširujúca doska sa volá MegaTinyCore od Spence Konde (http://drazzy.com/package_drazzy.com_index.json)
+
+Zobrazovanie na displeji je ovládané knižnicou U2G8, ktorú treba nainštalovať cez Library Manager.
+
+Program je napísaný s ohľadom na bezpečné vypnutie časovača. Pri ladení sa stávalo, že mikrokontrolér po vypnutí sa znova zapol a zamrzol, hlavne vtedy, keď za kontaktom relé K1 bol bol elektrolytický kondenzátor s kapacitou niekoľko desiatok až stoviek uF. Tento "bug" s napájaním je vyriešený zapnutím Watchdog a BOD (brown out detector - detekcia poklesu napätia pod bezpečnú hodnotu), ktoré mikrokontrolér pri probléme bezpečne reštartujú. Zároveň hneď na začiatku behu programu je na pine PA4 udržiavaná 2 sekundy hodnota LOW, čo zabráni náhodnému zapnutiu časovača. Časovač sa zapína podržaním tlačidla S1 On/Off aspoň 2 sekundy.
+
+Program do mikrokontroléra sa nahráva cez rozhranie UPDI vyvedené na konektor X1. Teda je potrebný programátor, ktorý sa na jednej strane zapojí do USB portu počítača a na druhej strane do konektora X1. 
+Programátor sa dá jednoducho vyrobiť z prevodníka USB-to-serial. Pozri napríklad... https://  
 
 
 
