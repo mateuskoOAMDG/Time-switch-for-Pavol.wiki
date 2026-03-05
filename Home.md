@@ -1,6 +1,6 @@
 # Timer - Časový spínač do automobilu
 **pracovná verzia** 
-Na PCB je bug - cievka relé je polarizovaná(!) a a ako na potvoru je sú prívody + a - cievky relé prehodené.
+Na PCB je bug - cievka relé je polarizovaná(!) a a ako na potvoru sú prívody + a - cievky relé prehodené.
 Dám tu opravenú verziu, zatiaľ je tu chybná PCB,
  
 ## Popis
