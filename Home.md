@@ -30,6 +30,7 @@ OLED displej je pripojený k mikrokontroléru cez I2C.
 Červená LED1 indikuje zopnuté relé.
 
 ## Schéma zapojenia
+<img alt="image" src="https://github.com/mateuskoOAMDG/Time-switch-for-Pavol/blob/main/images/sch-thumb.png" />
 
 ## Doska s plošnými spojmi - na PCB je bug, dám tu správnu verziu
 DPS je obojstranná s rozmermi 96 x 60 mm Masky na výrobu DPS aj výrobné Gerber súbory sú v repozitári.
