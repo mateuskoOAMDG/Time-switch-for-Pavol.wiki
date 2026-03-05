@@ -1,5 +1,8 @@
 # Timer - Časový spínač do automobilu
 **pracovná verzia** 
+Na PCB je bug - cievka relé je polarizovaná(!) a a ako na potvoru je sú prívody + a - cievky relé prehodené.
+Dám tu opravenú verziu, zatiaľ je tu chybná PCB,
+ 
 ## Popis
 Časový spínač je určený na spínanie napájania pre ohrievaciu podložku na sedadlo auta.
 Napája sa napätím 12 V a pomocou elektromagnetického relé spína záťaž 12V / 8A.
