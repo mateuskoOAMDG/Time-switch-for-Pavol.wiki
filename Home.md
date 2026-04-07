@@ -54,4 +54,89 @@ Krabička na časovač je vyrobená z dvoch dielov (top.stl, bottom.stl), ktoré
 Displej je podopretý dielom (support.stl) ktorý sa prilepí sa DPS v mieste displeja. 
 Na tlačidlá sú nasadené okrúhle hmatníky s priemerom 12 mm na dištančných dieloch (dist.stl).
 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/matth/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/matth/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:" ";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+Name | Timer v 1.3 v1 |   |   |  
+-- | -- | -- | -- | --
+Exported by | mattheusko |   |   |  
+Time of Export | 7. 4. 2026 12:21 |   |   |  
+  |   |   |   |  
+Reference Designators | Quantity | Value | Package |  
+  | 1 |   | Board |  
+12V | 1 | TERMINAL_2X_5MM_10A |   | terminal
+C1 | 1 | 330n |   | ceramic capacitor
+C2, C3 | 2 | 100n |   | ceramic capacitor
+D1, D2 | 2 | 1N4007 |   | diode
+D3, D4, D5 | 3 | 1N5818 |   | schottky diode
+IC1 | 1 | ATtiny3224 | SOIC14 | MCU
+IC2 | 1 | L78L05 | TO92 | stabilizer 5V
+K1 | 1 | G6C-1117P-US |   | relay
+LED1 | 1 | LED red 3mm |   | led
+Q1, Q2 | 2 | BC337 | TO92 | transistor NPN
+R1, R2, R4 | 3 | 1k | 0207/10 | resistor
+R3 | 1 | 10k | 0207/10 | resistor
+S1, S2, S3, S4 | 4 | B3F-4050 |   | switch TACT 12mm
+U1 | 1 | OLED 128x64 0,91' |   | OLED display I2C, 0,91'
+X1 | 1 | UPDI | 1X03 | pin strip; 3 pins
+X2 | 1 | TERMINAL_2X_5MM_10A |   | terminal
+
+
+
+</body>
+
+</html>
 
