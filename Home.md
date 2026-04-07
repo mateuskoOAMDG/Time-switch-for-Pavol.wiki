@@ -1,7 +1,5 @@
 # Timer - Časový spínač do automobilu
 **pracovná verzia** 
-Na PCB je bug - cievka relé je polarizovaná(!) a a ako na potvoru sú prívody + a - cievky relé prehodené.
-Dám tu opravenú verziu, zatiaľ je tu chybná PCB,
  
 ## Popis
 Časový spínač je určený na spínanie napájania pre ohrievaciu podložku na sedadlo auta.
@@ -30,7 +28,7 @@ OLED displej je pripojený k mikrokontroléru cez I2C.
 Červená LED1 indikuje zopnuté relé.
 
 ## Schéma zapojenia
-<img alt="image" src="https://github.com/mateuskoOAMDG/Time-switch-for-Pavol/blob/main/images/sch-thumb.png" />
+<img alt="Schéma" src="https://github.com/mateuskoOAMDG/Time-switch-for-Pavol/blob/main/images/Schematics-1.3.png" />
 
 ## Doska s plošnými spojmi - na PCB je bug, dám tu správnu verziu
 DPS je obojstranná s rozmermi 96 x 60 mm Masky na výrobu DPS aj výrobné Gerber súbory sú v repozitári.
