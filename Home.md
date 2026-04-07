@@ -33,9 +33,9 @@ OLED displej je pripojený k mikrokontroléru cez I2C.
 ## Doska s plošnými spojmi - na PCB je bug, dám tu správnu verziu
 DPS je obojstranná s rozmermi 96 x 60 mm Masky na výrobu DPS aj výrobné Gerber súbory sú v repozitári.
 
-<img alt="image" src="https://github.com/mateuskoOAMDG/Time-switch-for-Pavol/blob/main/images/pcb-top-thumb.png" />
-<img alt="image" src="https://github.com/mateuskoOAMDG/Time-switch-for-Pavol/blob/main/images/pcb-bottom-thumb.png" />
-<img alt="image" src="https://github.com/mateuskoOAMDG/Time-switch-for-Pavol/blob/main/images/pcb-assembly-thumb.png" />
+<img alt="DPS vrch" src="https://github.com/mateuskoOAMDG/Time-switch-for-Pavol/blob/main/images/PCB-Top-1.3.png" />
+<img alt="DPS spodok" src="https://github.com/mateuskoOAMDG/Time-switch-for-Pavol/blob/main/images/PCB-Bottom-1.3.png" />
+<img alt="Osadenie" src="https://github.com/mateuskoOAMDG/Time-switch-for-Pavol/blob/main/images/Assembly-1.3.png" />
 
 ## Softvér
 Program pre mikrokontrolér je vytvorený v prostredí Arduino, do ktorého bola doinštalovaná podpora pre tento typ mikrokontroléra. Rozširujúca doska sa volá MegaTinyCore od Spence Konde (http://drazzy.com/package_drazzy.com_index.json)
