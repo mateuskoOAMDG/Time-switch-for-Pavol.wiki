@@ -50,9 +50,9 @@ Programátor sa dá jednoducho vyrobiť z prevodníka USB-to-Serial.
 
 <img alt="image" src="https://github.com/mateuskoOAMDG/Time-switch-for-Pavol/blob/main/images/case-thumb.png" />
 
-Krabička na časovač je vyrobená z dvoch dielov (top.stl, bottom.stl), ktoré sa spoja štyrmi skrutkami 3x25 so zapustenou hlavou a maticami M3.
-Displej je podopretý dielom (support.stl) ktorý sa prilepí sa DPS v mieste displeja. 
-Na tlačidlá sú nasadené okrúhle hmatníky s priemerom 12 mm na dištančných dieloch (dist.stl).
+Krabička na časovač je vyrobená z dvoch dielov (case-top.stl, case-bottom.stl), ktoré sa spoja štyrmi skrutkami 3x25 so zapustenou hlavou a maticami M3.
+Displej je podopretý dielom (spacer-for-display.stl) ktorý sa prilepí sa DPS v mieste displeja. 
+Na tlačidlá sú nasadené okrúhle hmatníky s priemerom 12 mm na dištančných dieloch (button-spacer.stl).
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -67,7 +67,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/matth/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/matth/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\,";
 	mso-displayed-thousand-separator:" ";}
@@ -104,7 +104,7 @@ td
 	white-space:nowrap;
 	mso-rotate:0;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
